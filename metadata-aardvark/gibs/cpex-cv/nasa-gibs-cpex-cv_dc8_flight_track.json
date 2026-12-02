@@ -1,0 +1,54 @@
+{
+  "id": "nasa-gibs-cpex-cv_dc8_flight_track",
+  "dct_title_s": "DC-8 Flight Tracks (Per Flight), CPEX-CV/DC-8",
+  "dct_description_sm": [
+    "A daily visualization from NASA's Global Imagery Browse Services (GIBS), covering 2022-09-06 to 2022-10-03. Made from DC-8 Meteorological and Navigation Data CPEX-CV (metnavcpexcv, version 1, doi:10.5067/CPEXCV/GPS/DATA101).",
+    "The DC-8 Meteorological and Navigation Data CPEX-CV dataset is a subset of airborne measurements that include GPS positioning and trajectory data, aircraft orientation, and atmospheric state measurements of temperature, pressure, water vapor, and horizontal winds. These data were gathered during the Convective Processes Experiment – Cabo Verde (CPEX-CV) field campaign. The NASA CPEX-CV field campaign was based out of Sal Island, Cabo Verde from August through September 2022. The campaign is a continuation of CPEX – Aerosols and Winds (CPEX-AW) and will be conducted aboard the NASA DC-8 aircraft equipped with remote sensors and dropsonde-launch capability that will allow for the measurement of tropospheric aerosols, winds, temperature, water vapor, and precipitation. The overarching CPEX-CV goal was to investigate atmospheric dynamics, marine boundary layer properties, convection, the dust-laden Saharan Air Layer, and their interactions across various spatial scales to improve understanding and predictability of process-level lifecycles in the data-sparse tropical East Atlantic region. These data files are available from September 2, 2022, through October 3, 2022, in ASCII format."
+  ],
+  "dct_publisher_sm": [
+    "United States. National Aeronautics and Space Administration"
+  ],
+  "dct_temporal_sm": [
+    "2022-09-06 to 2022-10-03"
+  ],
+  "gbl_indexYear_im": [
+    2022
+  ],
+  "gbl_dateRange_drsim": [
+    "[2022 TO 2022]"
+  ],
+  "schema_provider_s": "National Aeronautics and Space Administration",
+  "dct_identifier_sm": [
+    "CPEX-CV_DC8_Flight_Track"
+  ],
+  "dct_subject_sm": [
+    "Suborbital Flight Tracks",
+    "Platform Characteristics"
+  ],
+  "dcat_theme_sm": [
+    "Climate"
+  ],
+  "dcat_keyword_sm": [
+    "Global Imagery Browse Services",
+    "NASA DC-8",
+    "Daily"
+  ],
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_format_s": "Mapbox Vector Tile",
+  "locn_geometry": "ENVELOPE(-118.157177, -14.931091, 39.340882, 1.845758)",
+  "dcat_bbox": "ENVELOPE(-118.157177, -14.931091, 39.340882, 1.845758)",
+  "dcat_centroid": "20.59332,-66.544134",
+  "pcdm_memberOf_sm": [
+    "nasa-gibs"
+  ],
+  "dct_rights_sm": [
+    "We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS)."
+  ],
+  "dct_accessRights_s": "Public",
+  "gbl_mdModified_dt": "2026-12-02T00:00:00Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_wxsIdentifier_s": "CPEX-CV_DC8_Flight_Track",
+  "dct_references_s": "{\"http://www.opengis.net/def/serviceType/ogc/wms\":\"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi\",\"http://schema.org/thumbnailUrl\":\"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=CPEX-CV_DC8_Flight_Track&STYLES=&SRS=EPSG:4326&BBOX=-180,-90,180,90&WIDTH=512&HEIGHT=256&FORMAT=image/jpeg\"}"
+}
