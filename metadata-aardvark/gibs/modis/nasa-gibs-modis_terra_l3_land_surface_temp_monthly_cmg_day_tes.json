@@ -7,13 +7,13 @@
     "The MOD21C3 dataset is a monthly composite LST product that uses an algorithm based on a simple averaging method. The algorithm calculates the average from all the cloud free MOD21A1D and MOD21A1N daily acquisitions from the 8-day period. Additional details regarding the method used to create this Level 3 (L3) product are available in the Algorithm Theoretical Basis Document (ATBD).",
     "The MODIS Land Surface Temperature product is available from both Terra (MOD21) and Aqua (MYD21) satellites. The sensor and imagery resolution is 1 km, and the temporal resolution is monthly.",
     "References: MOD21C3 doi:10.5067/MODIS/MOD21C3.061",
-    "A monthly visualization from NASA's Global Imagery Browse Services (GIBS), available from 2000-02-01 and updated as new data arrive."
+    "A monthly visualization from NASA's Global Imagery Browse Services (GIBS), covering 2000-02-01 to 2026-11-01."
   ],
   "dct_publisher_sm": [
     "United States. National Aeronautics and Space Administration"
   ],
   "dct_temporal_sm": [
-    "2000-02-01 to present"
+    "2000-02-01 to 2026-11-01"
   ],
   "gbl_indexYear_im": [
     2000,
@@ -79,7 +79,7 @@
     "We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS)."
   ],
   "dct_accessRights_s": "Public",
-  "gbl_mdModified_dt": "2026-10-05T00:00:00Z",
+  "gbl_mdModified_dt": "2026-12-15T00:00:00Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_wxsIdentifier_s": "MODIS_Terra_L3_Land_Surface_Temp_Monthly_CMG_Day_TES",
   "dct_references_s": "{\"https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames\":\"https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_L3_Land_Surface_Temp_Monthly_CMG_Day_TES/default/default/GoogleMapsCompatible_Level6/{z}/{y}/{x}.png\",\"http://www.opengis.net/def/serviceType/ogc/wmts\":\"https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/WMTSCapabilities.xml\",\"http://www.opengis.net/def/serviceType/ogc/wms\":\"https://gibs.earthdata.nasa.gov/wms/epsg3857/best/wms.cgi\",\"http://schema.org/url\":\"https://worldview.earthdata.nasa.gov/?l=Coastlines_15m,MODIS_Terra_L3_Land_Surface_Temp_Monthly_CMG_Day_TES\",\"http://schema.org/thumbnailUrl\":\"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Terra_L3_Land_Surface_Temp_Monthly_CMG_Day_TES&STYLES=&SRS=EPSG:4326&BBOX=-180,-90,180,90&WIDTH=512&HEIGHT=256&FORMAT=image/jpeg\"}"

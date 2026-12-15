@@ -5,7 +5,7 @@
     "The MODIS/Terra Days with Snow Cover (L3, Monthly, Average Percent) layer displays the average monthly snow cover as a percentage for each 0.05 km Climate Modeling Grid (CMG) cell. Monthly averages are computed from daily snow cover observations in the MODIS/Terra Snow Cover Daily L3 Global 0.05Deg CMG (MOD10C1) data set. Snow cover is detected using the Normalized Difference Snow Index (NDSI) snow cover algorithm and shows the presence of snow during day time and under cloud free condition only.",
     "Seasonal snow cover is an important part of Earth’s climate system. It helps regulate the Earth’s surface temperature and is crucial for predicting snow and flooding.",
     "The Moderate Resolution Imaging Spectroradiometer (MODIS) is a 36-band visible to thermal-infrared sensor onboard the Terra and Aqua satellites. Two of the bands are imaged at a nominal resolution of 250 m at nadir, five bands at 500 m, and the remaining bands at 1000 m.",
-    "A monthly visualization from NASA's Global Imagery Browse Services (GIBS), available from 2000-03-01 and updated as new data arrive. Made from MODIS/Terra Snow Cover Monthly L3 Global 0.05Deg CMG V061 (MOD10CM, version 61, doi:10.5067/MODIS/MOD10CM.061)."
+    "A monthly visualization from NASA's Global Imagery Browse Services (GIBS), covering 2000-03-01 to 2026-11-01. Made from MODIS/Terra Snow Cover Monthly L3 Global 0.05Deg CMG V061 (MOD10CM, version 61, doi:10.5067/MODIS/MOD10CM.061)."
   ],
   "dct_creator_sm": [
     "NASA/GSFC/SED/ESD/HBSL/BISB/MODAPS"
@@ -14,7 +14,7 @@
     "United States. National Aeronautics and Space Administration"
   ],
   "dct_temporal_sm": [
-    "2000-03-01 to present"
+    "2000-03-01 to 2026-11-01"
   ],
   "gbl_indexYear_im": [
     2000,
@@ -81,7 +81,7 @@
     "We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS)."
   ],
   "dct_accessRights_s": "Public",
-  "gbl_mdModified_dt": "2026-10-05T00:00:00Z",
+  "gbl_mdModified_dt": "2026-12-15T00:00:00Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_wxsIdentifier_s": "MODIS_Terra_L3_Snow_Cover_Monthly_Average_Pct",
   "dct_references_s": "{\"https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames\":\"https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_L3_Snow_Cover_Monthly_Average_Pct/default/default/GoogleMapsCompatible_Level6/{z}/{y}/{x}.png\",\"http://www.opengis.net/def/serviceType/ogc/wmts\":\"https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/WMTSCapabilities.xml\",\"http://www.opengis.net/def/serviceType/ogc/wms\":\"https://gibs.earthdata.nasa.gov/wms/epsg3857/best/wms.cgi\",\"http://schema.org/url\":\"https://worldview.earthdata.nasa.gov/?l=Coastlines_15m,MODIS_Terra_L3_Snow_Cover_Monthly_Average_Pct\",\"http://schema.org/thumbnailUrl\":\"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Terra_L3_Snow_Cover_Monthly_Average_Pct&STYLES=&SRS=EPSG:4326&BBOX=-180,-90,180,90&WIDTH=512&HEIGHT=256&FORMAT=image/jpeg\"}"

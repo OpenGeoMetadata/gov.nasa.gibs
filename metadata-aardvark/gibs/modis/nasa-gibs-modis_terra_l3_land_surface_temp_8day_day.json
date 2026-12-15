@@ -4,13 +4,13 @@
   "dct_description_sm": [
     "The MODIS Land Surface Temperature (L3, 8-Day, Day) layer displays 8-day, day-time land surface temperature in Kelvin (K). It is created from the MOD11A2 product which provides an average 8-day per-pixel Land Surface Temperature and Emissivity (LST&E) with a 1 kilometer (km) spatial resolution. Each pixel value in the MOD11A2 is a simple average of all the corresponding Terra MODIS Land Surface Temperature & Emissivity (LST&E) daily pixels collected within that 8-day period. The 8-day compositing period was chosen because twice that period is the exact ground track repeat period of the Terra and Aqua platforms. The Land Surface Temperature layer is a representation of daytime LST.",
     "References: MOD11A2 doi:10.5067/MODIS/MOD11A2.061",
-    "An 8-day visualization from NASA's Global Imagery Browse Services (GIBS), available from 2000-02-26 and updated as new data arrive."
+    "An 8-day visualization from NASA's Global Imagery Browse Services (GIBS), covering 2000-02-26 to 2026-11-25."
   ],
   "dct_publisher_sm": [
     "United States. National Aeronautics and Space Administration"
   ],
   "dct_temporal_sm": [
-    "2000-02-26 to present"
+    "2000-02-26 to 2026-11-25"
   ],
   "gbl_indexYear_im": [
     2000,
@@ -76,7 +76,7 @@
     "We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS)."
   ],
   "dct_accessRights_s": "Public",
-  "gbl_mdModified_dt": "2026-10-05T00:00:00Z",
+  "gbl_mdModified_dt": "2026-12-15T00:00:00Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_wxsIdentifier_s": "MODIS_Terra_L3_Land_Surface_Temp_8Day_Day",
   "dct_references_s": "{\"https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames\":\"https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_L3_Land_Surface_Temp_8Day_Day/default/default/GoogleMapsCompatible_Level7/{z}/{y}/{x}.png\",\"http://www.opengis.net/def/serviceType/ogc/wmts\":\"https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/WMTSCapabilities.xml\",\"http://www.opengis.net/def/serviceType/ogc/wms\":\"https://gibs.earthdata.nasa.gov/wms/epsg3857/best/wms.cgi\",\"http://schema.org/url\":\"https://worldview.earthdata.nasa.gov/?l=Coastlines_15m,MODIS_Terra_L3_Land_Surface_Temp_8Day_Day\",\"http://schema.org/thumbnailUrl\":\"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Terra_L3_Land_Surface_Temp_8Day_Day&STYLES=&SRS=EPSG:4326&BBOX=-180,-90,180,90&WIDTH=512&HEIGHT=256&FORMAT=image/jpeg\"}"
