@@ -20,10 +20,11 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ],
   "gbl_dateRange_drsim": [
-    "[2023 TO 2026]"
+    "[2023 TO 2027]"
   ],
   "schema_provider_s": "National Aeronautics and Space Administration",
   "dct_identifier_sm": [
@@ -59,7 +60,7 @@
     "We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS)."
   ],
   "dct_accessRights_s": "Public",
-  "gbl_mdModified_dt": "2026-12-20T00:00:00Z",
+  "gbl_mdModified_dt": "2027-01-01T00:00:00Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_wxsIdentifier_s": "TEMPO_L2_Ozone_Profile_Troposphere_Column_Granule",
   "dct_references_s": "{\"https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames\":\"https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/TEMPO_L2_Ozone_Profile_Troposphere_Column_Granule/default/default/GoogleMapsCompatible_Level7/{z}/{y}/{x}.png\",\"http://www.opengis.net/def/serviceType/ogc/wmts\":\"https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/WMTSCapabilities.xml\",\"http://www.opengis.net/def/serviceType/ogc/wms\":\"https://gibs.earthdata.nasa.gov/wms/epsg3857/best/wms.cgi\",\"http://schema.org/url\":\"https://worldview.earthdata.nasa.gov/?l=Coastlines_15m,TEMPO_L2_Ozone_Profile_Troposphere_Column_Granule\",\"http://schema.org/thumbnailUrl\":\"https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=TEMPO_L2_Ozone_Profile_Troposphere_Column_Granule&STYLES=&SRS=EPSG:4326&BBOX=-180,-90,180,90&WIDTH=512&HEIGHT=256&FORMAT=image/jpeg\"}"
